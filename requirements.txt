@@ -3,10 +3,8 @@ numpy
 pandas
 matplotlib
 seaborn
-# scikit-learn
 joblib
 streamlit
-# category_encoders
 Flask
 kagglehub
 scikit-learn
@@ -14,3 +12,7 @@ category-encoders==2.8.1
 openpyxl
 plotly
 nbconvert
+xgboost
+gensim
+keras
+torch
