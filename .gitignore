@@ -8,8 +8,6 @@
 .claude/
 .streamlit
 # ppt | PDF -> keep it
-PDFs
-presentations
 *.pdf
 *.pptx
 # test
