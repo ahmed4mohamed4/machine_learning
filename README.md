@@ -10,13 +10,10 @@
 
 | Step | Topic |
 | --- | --- |
-| 1 | [Statistics & Linear Algebra](1_statistics_linear_algebra/) |
-| 2 | [Python basics & OOP concepts](2_python_basics/) |
-| 3 | [Numpy - Pandas - Matplotlib](3_numpy_pandas_matplotlib/) |
-| 4 |  [Encoder](./4_encoder/) |
-| 5 | [Linear Regression](./5_linear_regression/)|
-| 5 | Logistic Regression ⏳|
-| ⭐ |  [projects](projects/) |
+| 1 |  [Encoder](./encoder/) |
+| 2 | [Linear Regression](./linear_regression/)|
+| 3 | Logistic Regression ⏳|
+| ⭐ |  [projects](./projects/) |
 
 
 ## Getting started
