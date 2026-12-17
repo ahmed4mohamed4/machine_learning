@@ -11,10 +11,12 @@
 PDFs
 presentations
 *.pdf
+*.pptx
 # test
 test
 # task
 task
+tasks
 
 __pycache__
 
